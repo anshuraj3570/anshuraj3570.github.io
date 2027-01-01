@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Anshu Raj — Final-year B.Tech Computer Science (Data Science) student focused on Data Analytics, Machine Learning, NLP, and AI software solutions." />
+  <meta property="og:title" content="Anshu Raj — Data Science & ML Portfolio" />
+  <meta property="og:description" content="Final-year B.Tech CSE (Data Science) student at Government Engineering College, Sheohar. Building practical supervised ML, NLP, and data analytics solutions." />
+  <title>Anshu Raj — Computer Science (Data Science) Portfolio</title>
+
+  <!-- Modern Quad-Font Editorial System -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090A0F'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%2338BDF8' stroke-opacity='0.5' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23EDEDF4'%3EAR%3C/text%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Texture & Cursor Glow -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a href="#top" class="brand" aria-label="Anshu Raj Home">
+        <span class="brand-mark">AR</span>
+        <span class="brand-text">Anshu Raj<span class="brand-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview" class="nav-link">Overview</a></li>
+        <li><a href="#work" class="nav-link">Projects</a></li>
+        <li><a href="#stack" class="nav-link">Skills</a></li>
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn cmd-trigger" id="cmdTrigger" aria-label="Open command palette (Ctrl+K)" title="Quick jump (Ctrl+K)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="cmd-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark and light theme" title="Switch theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="page-container">
+    <!-- SECTION 1: HERO BENTO -->
+    <section id="overview" class="hero-section" aria-label="Introduction">
+      <div class="hero-bento">
+        <!-- Main Editorial Card -->
+        <article class="bento-card hero-main reveal">
+          <div class="hero-top-row">
+            <span class="status-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Open to Opportunities · Class of 2027
+            </span>
+            <span class="mono-meta">PORTFOLIO / V2.7</span>
+          </div>
+
+          <h1 class="hero-headline">
+            Turning raw data into <em>intelligent</em> &amp; practical software.
+          </h1>
+
+          <p class="hero-summary">
+            I’m <strong>Anshu Raj</strong>, a final-year B.Tech Computer Science (Data Science) student at Government Engineering College, Sheohar. Focused on data analytics, supervised machine learning with scikit-learn, and applying AI technologies to solve real-world problems.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#work" class="btn btn-primary">
+              Explore Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+            <button type="button" class="btn btn-subtle" data-copy="anshuraj3570@gmail.com" data-copy-label="Email">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              Copy Email
+            </button>
+          </div>
+
+          <div class="hero-socials">
+            <a href="#" class="social-chip" data-link="github" target="_blank" rel="noopener noreferrer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="social-chip" data-link="linkedin" target="_blank" rel="noopener noreferrer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+              LinkedIn
+            </a>
+            <a href="mailto:anshuraj3570@gmail.com" class="social-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              anshuraj3570@gmail.com
+            </a>
+          </div>
+        </article>
+
+        <!-- Side Telemetry Card -->
+        <aside class="bento-card hero-side reveal">
+          <div class="orbital-visual" aria-hidden="true">
+            <svg viewBox="0 0 220 220" class="orbital-svg">
+              <defs>
+                <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.32" />
+                  <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <circle cx="110" cy="110" r="88" fill="url(#orbGlow)" />
+              <circle cx="110" cy="110" r="86" fill="none" stroke="var(--border-strong)" stroke-dasharray="3 6" />
+              <circle cx="110" cy="110" r="58" fill="none" stroke="var(--border)" />
+              <g class="orbit-ring">
+                <circle cx="110" cy="24" r="4.5" fill="var(--accent)" />
+                <circle cx="186" cy="148" r="3" fill="var(--emerald)" />
+              </g>
+              <g class="orbit-ring-reverse">
+                <circle cx="52" cy="110" r="3" fill="var(--amber)" />
+              </g>
+              <text x="110" y="106" text-anchor="middle" dominant-baseline="middle" class="orb-monogram">AR</text>
+              <text x="110" y="132" text-anchor="middle" class="orb-sub">DATA &amp; ML</text>
+            </svg>
+          </div>
+
+          <div class="telemetry-list">
+            <div class="telemetry-row">
+              <span class="t-label">BASE</span>
+              <span class="t-value">Bihar, India</span>
+            </div>
+            <div class="telemetry-row">
+              <span class="t-label">LOCAL TIME</span>
+              <span class="t-value mono" id="istClock">--:--:-- IST</span>
+            </div>
+            <div class="telemetry-row">
+              <span class="t-label">DEGREE</span>
+              <span class="t-value">B.Tech CSE (DS)</span>
+            </div>
+            <div class="telemetry-row">
+              <span class="t-label">LANGUAGES</span>
+              <span class="t-value">English · Hindi</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Bento Stat Strip -->
+      <div class="stats-grid reveal">
+        <div class="bento-card stat-card">
+          <span class="stat-label">CURRENT CGPA</span>
+          <div class="stat-value">7.4<span class="stat-unit">/10</span></div>
+          <p class="stat-note">GEC Sheohar · 2023–2027</p>
+        </div>
+        <div class="bento-card stat-card">
+          <span class="stat-label">LEETCODE</span>
+          <div class="stat-value">65<span class="stat-accent">+</span></div>
+          <p class="stat-note">DSA Problems Solved</p>
+        </div>
+        <div class="bento-card stat-card">
+          <span class="stat-label">AI INTERNSHIP</span>
+          <div class="stat-value">6<span class="stat-unit"> Wks</span></div>
+          <p class="stat-note">AICTE × IBM SkillsBuild</p>
+        </div>
+        <div class="bento-card stat-card">
+          <span class="stat-label">CERTIFICATIONS</span>
+          <div class="stat-value">04</div>
+          <p class="stat-note">Google · Cisco · CWH</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: FEATURED PROJECTS (ASYMMETRIC BENTO) -->
+    <section id="work" class="section-block" aria-labelledby="workHeading">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">01 / SELECTED WORK</span>
+          <h2 id="workHeading" class="section-title">Featured <em>Projects</em></h2>
+        </div>
+
+        <div class="filter-group" role="tablist" aria-label="Filter projects by domain">
+          <button type="button" class="filter-pill active" data-project-filter="all" role="tab" aria-selected="true">All <span class="pill-count">3</span></button>
+          <button type="button" class="filter-pill" data-project-filter="classification" role="tab" aria-selected="false">Classification</button>
+          <button type="button" class="filter-pill" data-project-filter="regression" role="tab" aria-selected="false">Regression</button>
+          <button type="button" class="filter-pill" data-project-filter="nlp" role="tab" aria-selected="false">NLP</button>
+        </div>
+      </div>
+
+      <div class="projects-bento" id="projectsGrid">
+        <!-- Project 1: Wide Feature Card - CardioAI -->
+        <article class="bento-card project-card project-wide reveal" data-category="classification" data-project-id="cardioai" tabindex="0" role="button" aria-label="Inspect CardioAI Heart Disease Prediction case study">
+          <div class="project-visual visual-cardio" aria-hidden="true">
+            <span class="visual-badge">CONCEPTUAL PIPELINE · CLASSIFICATION</span>
+            <svg viewBox="0 0 560 200" class="project-svg" preserveAspectRatio="xMidYMid meet">
+              <defs>
+                <linearGradient id="ecgGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.2" />
+                  <stop offset="50%" stop-color="var(--accent)" stop-opacity="1" />
+                  <stop offset="100%" stop-color="var(--emerald)" stop-opacity="0.95" />
+                </linearGradient>
+                <linearGradient id="ecgFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.18" />
+                  <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+              <!-- Subtle chart grid -->
+              <g stroke="var(--border)" stroke-width="1" stroke-dasharray="3 5">
+                <line x1="20" y1="45" x2="540" y2="45" />
+                <line x1="20" y1="95" x2="540" y2="95" />
+                <line x1="20" y1="145" x2="540" y2="145" />
+              </g>
+              <path d="M20 120 L110 120 L128 108 L142 128 L158 120 L180 120 L195 52 L212 162 L228 96 L244 120 L276 120 L296 102 L316 120 L358 120 L374 58 L390 158 L406 94 L424 120 L460 120 L478 106 L496 120 L540 120 L540 190 L20 190 Z" fill="url(#ecgFill)" />
+              <path class="draw-line" d="M20 120 L110 120 L128 108 L142 128 L158 120 L180 120 L195 52 L212 162 L228 96 L244 120 L276 120 L296 102 L316 120 L358 120 L374 58 L390 158 L406 94 L424 120 L460 120 L478 106 L496 120 L540 120" fill="none" stroke="url(#ecgGrad)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+              <circle cx="195" cy="52" r="5" fill="var(--accent)" />
+              <circle cx="374" cy="58" r="5" fill="var(--emerald)" />
+              <g font-family="JetBrains Mono, monospace" font-size="11" fill="var(--text-muted)">
+                <text x="26" y="34">HEALTH INPUT</text>
+                <text x="210" y="34">SCIKIT-LEARN CLASSIFIER</text>
+                <text x="415" y="34">RISK PREDICTION</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta-row">
+              <span class="project-index">01 · SUPERVISED CLASSIFICATION</span>
+              <span class="open-hint">
+                View Workflow
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </span>
+            </div>
+            <h3 class="project-title">CardioAI — Heart Disease Prediction</h3>
+            <p class="project-desc">
+              A machine-learning classification project focused on predicting heart disease from health-related input data, applying the complete supervised-learning workflow with scikit-learn for model development and evaluation.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Classification</span>
+              <span class="tag">Healthcare Data</span>
+              <span class="tag">Model Evaluation</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: House Price Prediction -->
+        <article class="bento-card project-card reveal" data-category="regression" data-project-id="houseprice" tabindex="0" role="button" aria-label="Inspect House Price Prediction case study">
+          <div class="project-visual visual-house" aria-hidden="true">
+            <span class="visual-badge">CONCEPTUAL · REGRESSION</span>
+            <svg viewBox="0 0 360 175" class="project-svg" preserveAspectRatio="xMidYMid meet">
+              <g stroke="var(--border)" stroke-width="1">
+                <line x1="32" y1="24" x2="32" y2="148" />
+                <line x1="32" y1="148" x2="336" y2="148" />
+              </g>
+              <g stroke="var(--border)" stroke-width="1" stroke-dasharray="2 5">
+                <line x1="32" y1="108" x2="336" y2="108" />
+                <line x1="32" y1="68" x2="336" y2="68" />
+              </g>
+              <!-- Scatter dots -->
+              <g fill="var(--accent)" opacity="0.8">
+                <circle cx="58" cy="132" r="4" />
+                <circle cx="84" cy="116" r="4.5" />
+                <circle cx="112" cy="122" r="3.5" />
+                <circle cx="144" cy="96" r="4.5" />
+                <circle cx="176" cy="100" r="4" />
+                <circle cx="204" cy="78" r="5" />
+                <circle cx="236" cy="84" r="3.5" />
+                <circle cx="268" cy="56" r="4.5" />
+                <circle cx="298" cy="48" r="4" />
+                <circle cx="318" cy="36" r="4.5" />
+              </g>
+              <line x1="44" y1="138" x2="328" y2="34" stroke="var(--amber)" stroke-width="2.2" stroke-linecap="round" />
+              <text x="42" y="166" font-family="JetBrains Mono, monospace" font-size="10" fill="var(--text-muted)">FEATURES</text>
+              <text x="242" y="166" font-family="JetBrains Mono, monospace" font-size="10" fill="var(--amber)">LINEAR FIT</text>
+            </svg>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta-row">
+              <span class="project-index">02 · REGRESSION</span>
+              <span class="open-hint">
+                Details
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </span>
+            </div>
+            <h3 class="project-title">House Price Prediction</h3>
+            <p class="project-desc">
+              Supervised regression project in Python estimating house prices from structured data with feature handling, data preparation, and scikit-learn model evaluation.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Regression</span>
+              <span class="tag">Feature Handling</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Fake News Detection -->
+        <article class="bento-card project-card reveal" data-category="nlp" data-project-id="fakenews" tabindex="0" role="button" aria-label="Inspect Fake News Detection case study">
+          <div class="project-visual visual-nlp" aria-hidden="true">
+            <span class="visual-badge">CONCEPTUAL · NLP</span>
+            <div class="nlp-pipeline">
+              <div class="nlp-node">
+                <span class="nlp-k">TEXT</span>
+                <span class="nlp-v">“Article...”</span>
+              </div>
+              <span class="nlp-arrow">→</span>
+              <div class="nlp-node">
+                <span class="nlp-k">NLP</span>
+                <span class="nlp-v">Tokens &amp; Vectors</span>
+              </div>
+              <span class="nlp-arrow">→</span>
+              <div class="nlp-node nlp-out">
+                <span class="nlp-k">CLASS</span>
+                <span class="nlp-v">Real / Fake</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta-row">
+              <span class="project-index">03 · TEXT CLASSIFICATION</span>
+              <span class="open-hint">
+                Details
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </span>
+            </div>
+            <h3 class="project-title">Fake News Detection</h3>
+            <p class="project-desc">
+              Text classification system combining natural language processing (NLP) and supervised machine learning in Python to distinguish real news articles from fake ones.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">NLP</span>
+              <span class="tag">Text Classification</span>
+              <span class="tag">Supervised ML</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE ML WORKFLOW STRIP -->
+    <section class="section-block reveal" aria-labelledby="workflowHeading">
+      <div class="bento-card workflow-card">
+        <div class="workflow-header">
+          <div>
+            <span class="eyebrow">02 / METHODOLOGY</span>
+            <h2 id="workflowHeading" class="workflow-title">How I Approach an ML Problem</h2>
+          </div>
+          <span class="mono-meta">Click any stage to inspect tools</span>
+        </div>
+
+        <div class="workflow-steps" role="tablist" aria-label="Machine learning workflow stages">
+          <button type="button" class="wf-step active" data-wf="0" role="tab" aria-selected="true">
+            <span class="wf-num">01</span>
+            <span class="wf-name">Collection</span>
+          </button>
+          <button type="button" class="wf-step" data-wf="1" role="tab" aria-selected="false">
+            <span class="wf-num">02</span>
+            <span class="wf-name">Prep &amp; EDA</span>
+          </button>
+          <button type="button" class="wf-step" data-wf="2" role="tab" aria-selected="false">
+            <span class="wf-num">03</span>
+            <span class="wf-name">Training</span>
+          </button>
+          <button type="button" class="wf-step" data-wf="3" role="tab" aria-selected="false">
+            <span class="wf-num">04</span>
+            <span class="wf-name">Evaluation</span>
+          </button>
+          <button type="button" class="wf-step" data-wf="4" role="tab" aria-selected="false">
+            <span class="wf-num">05</span>
+            <span class="wf-name">Deployment</span>
+          </button>
+        </div>
+
+        <div class="workflow-panel" id="workflowPanel" aria-live="polite">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SKILLS MATRIX -->
+    <section id="stack" class="section-block" aria-labelledby="stackHeading">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">03 / TECHNICAL STACK</span>
+          <h2 id="stackHeading" class="section-title">Skills &amp; <em>Tooling</em></h2>
+        </div>
+
+        <div class="filter-group" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-pill active" data-skill-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-pill" data-skill-filter="ml" role="tab" aria-selected="false">ML &amp; AI</button>
+          <button type="button" class="filter-pill" data-skill-filter="data" role="tab" aria-selected="false">Data &amp; Viz</button>
+          <button type="button" class="filter-pill" data-skill-filter="code" role="tab" aria-selected="false">Code &amp; DB</button>
+          <button type="button" class="filter-pill" data-skill-filter="tools" role="tab" aria-selected="false">Tools &amp; Core</button>
+        </div>
+      </div>
+
+      <div class="skills-bento" id="skillsGrid">
+        <article class="bento-card skill-card reveal" data-skill-group="code">
+          <div class="skill-head">
+            <span class="skill-cat">PROGRAMMING</span>
+            <span class="skill-count">04</span>
+          </div>
+          <h3 class="skill-title">Languages</h3>
+          <div class="skill-chips">
+            <span>Python</span>
+            <span>SQL (MySQL)</span>
+            <span>C</span>
+            <span>C++</span>
+          </div>
+        </article>
+
+        <article class="bento-card skill-card skill-span-2 reveal" data-skill-group="ml">
+          <div class="skill-head">
+            <span class="skill-cat">ML &amp; DEEP LEARNING</span>
+            <span class="skill-count">05</span>
+          </div>
+          <h3 class="skill-title">Machine Learning &amp; AI</h3>
+          <div class="skill-chips">
+            <span class="chip-accent">Scikit-learn</span>
+            <span>TensorFlow / Keras</span>
+            <span>NLP</span>
+            <span>Neural Networks</span>
+            <span>Large Language Models (LLMs)</span>
+          </div>
+        </article>
+
+        <article class="bento-card skill-card skill-span-2 reveal" data-skill-group="data">
+          <div class="skill-head">
+            <span class="skill-cat">DATA ANALYSIS</span>
+            <span class="skill-count">06</span>
+          </div>
+          <h3 class="skill-title">Analytics &amp; Statistics</h3>
+          <div class="skill-chips">
+            <span class="chip-accent">Pandas</span>
+            <span class="chip-accent">NumPy</span>
+            <span>Data Cleaning &amp; Preprocessing</span>
+            <span>EDA</span>
+            <span>Statistics &amp; Probability</span>
+            <span>Data Collection Techniques</span>
+          </div>
+        </article>
+
+        <article class="bento-card skill-card reveal" data-skill-group="data">
+          <div class="skill-head">
+            <span class="skill-cat">VISUALIZATION</span>
+            <span class="skill-count">05</span>
+          </div>
+          <h3 class="skill-title">BI &amp; Plotting</h3>
+          <div class="skill-chips">
+            <span>Matplotlib</span>
+            <span>Seaborn</span>
+            <span>Tableau</span>
+            <span>Power BI</span>
+            <span>Excel</span>
+          </div>
+        </article>
+
+        <article class="bento-card skill-card reveal" data-skill-group="code">
+          <div class="skill-head">
+            <span class="skill-cat">DATABASES</span>
+            <span class="skill-count">02</span>
+          </div>
+          <h3 class="skill-title">Storage</h3>
+          <div class="skill-chips">
+            <span>MySQL</span>
+            <span>SQLite</span>
+          </div>
+        </article>
+
+        <article class="bento-card skill-card reveal" data-skill-group="tools">
+          <div class="skill-head">
+            <span class="skill-cat">DEPLOYMENT &amp; TOOLS</span>
+            <span class="skill-count">07</span>
+          </div>
+          <h3 class="skill-title">Workflow Environment</h3>
+          <div class="skill-chips">
+            <span>Streamlit</span>
+            <span>Flask</span>
+            <span>Git / GitHub</span>
+            <span>Jupyter Notebook</span>
+            <span>VS Code</span>
+            <span>Google Colab</span>
+            <span>Conda</span>
+          </div>
+        </article>
+
+        <article class="bento-card skill-card reveal" data-skill-group="tools">
+          <div class="skill-head">
+            <span class="skill-cat">FOUNDATIONS</span>
+            <span class="skill-count">02</span>
+          </div>
+          <h3 class="skill-title">Core Concepts</h3>
+          <div class="skill-chips">
+            <span>Object-Oriented Programming (OOP)</span>
+            <span>Data Structures &amp; Algorithms (DSA)</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 5: EXPERIENCE, EDUCATION & CERTIFICATIONS -->
+    <section id="journey" class="section-block" aria-labelledby="journeyHeading">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">04 / BACKGROUND</span>
+          <h2 id="journeyHeading" class="section-title">Experience, Education &amp; <em>Credentials</em></h2>
+        </div>
+      </div>
+
+      <div class="journey-grid">
+        <!-- Left column: Experience + Education -->
+        <div class="journey-col reveal">
+          <article class="bento-card timeline-card">
+            <span class="card-kicker">EXPERIENCE</span>
+            <div class="timeline-item">
+              <div class="tl-top">
+                <h3 class="tl-role">AI Internship</h3>
+                <span class="tl-date">MAY 2026 – JUN 2026</span>
+              </div>
+              <p class="tl-org">AICTE · Edunet Foundation (in collaboration with IBM SkillsBuild)</p>
+              <ul class="tl-bullets">
+                <li>Completed a six-week Artificial Intelligence internship with guided training and project-based learning.</li>
+                <li>Gained exposure to AI concepts, tools, and applied problem-solving through structured activities.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card timeline-card">
+            <span class="card-kicker">EDUCATION</span>
+            <div class="timeline-item">
+              <div class="tl-top">
+                <h3 class="tl-role">B.Tech in CSE (Data Science)</h3>
+                <span class="tl-date">2023 – 2027 (Expected)</span>
+              </div>
+              <p class="tl-org">Government Engineering College, Sheohar, Bihar</p>
+              <div class="cgpa-bar-wrap">
+                <div class="cgpa-label">
+                  <span>Current CGPA</span>
+                  <span class="mono"><strong>7.4</strong> / 10.00</span>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                  <div class="progress-fill" style="width: 74%;"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Right column: Certifications + Problem Solving -->
+        <div class="journey-col reveal">
+          <article class="bento-card cert-featured-card">
+            <div class="cert-top-row">
+              <span class="card-kicker">FEATURED CERTIFICATION</span>
+              <span class="tl-date">AUG 2026</span>
+            </div>
+            <h3 class="tl-role">Google Analytics Certification (2026)</h3>
+            <p class="tl-org">Issued by Google · Valid until August 3, 2027</p>
+            <div class="cert-id-box">
+              <div>
+                <span class="cert-id-label">CERTIFICATE ID</span>
+                <span class="cert-id-val mono">190493854</span>
+              </div>
+              <button type="button" class="copy-mini-btn" data-copy="190493854" data-copy-label="Certificate ID">Copy ID</button>
+            </div>
+          </article>
+
+          <article class="bento-card cert-list-card">
+            <span class="card-kicker">ADDITIONAL CERTIFICATIONS</span>
+            <ul class="cert-list">
+              <li>
+                <div>
+                  <strong>Data Science</strong>
+                  <span>CodeWithHarry</span>
+                </div>
+                <span class="cert-tag">DS</span>
+              </li>
+              <li>
+                <div>
+                  <strong>Python Essentials 1</strong>
+                  <span>Cisco Networking Academy</span>
+                </div>
+                <span class="cert-tag">PY</span>
+              </li>
+              <li>
+                <div>
+                  <strong>Data Structures and Algorithms (DSA)</strong>
+                  <span>Cisco Networking Academy</span>
+                </div>
+                <span class="cert-tag">DSA</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="bento-card problem-card">
+            <div>
+              <span class="card-kicker">PROBLEM SOLVING</span>
+              <h3 class="tl-role">LeetCode Practice</h3>
+              <p class="tl-org">Consistent hands-on algorithmic &amp; DSA problem solving</p>
+            </div>
+            <div class="lc-badge">
+              <span class="lc-num">65+</span>
+              <span class="lc-lbl">SOLVED</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CONTACT BENTO -->
+    <section id="contact" class="section-block" aria-labelledby="contactHeading">
+      <div class="contact-bento reveal">
+        <div class="bento-card contact-main">
+          <span class="eyebrow">05 / GET IN TOUCH</span>
+          <h2 id="contactHeading" class="contact-title">
+            Let’s build something <em>meaningful</em> together.
+          </h2>
+          <p class="contact-copy">
+            I’m actively interested in internships, entry-level roles, and collaborative projects across Data Science, Data Analytics, Machine Learning, and AI software engineering.
+          </p>
+
+          <div class="contact-direct-grid">
+            <button type="button" class="contact-tile" data-copy="anshuraj3570@gmail.com" data-copy-label="Email">
+              <span class="ct-label">EMAIL (CLICK TO COPY)</span>
+              <span class="ct-value">anshuraj3570@gmail.com</span>
+            </button>
+            <button type="button" class="contact-tile" data-copy="+91-7461854374" data-copy-label="Phone number">
+              <span class="ct-label">PHONE (CLICK TO COPY)</span>
+              <span class="ct-value">+91-7461854374</span>
+            </button>
+            <a href="#" class="contact-tile" data-link="linkedin" target="_blank" rel="noopener noreferrer">
+              <span class="ct-label">NETWORK</span>
+              <span class="ct-value">LinkedIn ↗</span>
+            </a>
+            <a href="#" class="contact-tile" data-link="github" target="_blank" rel="noopener noreferrer">
+              <span class="ct-label">CODE</span>
+              <span class="ct-value">GitHub ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="bento-card contact-form" id="quickMessageForm" novalidate>
+          <span class="card-kicker">QUICK MESSAGE DRAFT</span>
+          <p class="form-note">Composes an email directly in your mail app — no data is stored on any server.</p>
+
+          <label class="field">
+            <span>Your Name</span>
+            <input type="text" name="senderName" placeholder="Recruiter / Collaborator name" required />
+          </label>
+          <label class="field">
+            <span>Subject</span>
+            <input type="text" name="subject" placeholder="Internship opportunity / Project idea" required />
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Hi Anshu, I'd love to connect regarding..." required></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            Open in Email App
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="brand-text">Anshu Raj<span class="brand-dot">.</span></span>
+        <span class="mono-meta">Bihar, India · B.Tech CSE (Data Science) · 2027</span>
+      </div>
+      <div class="footer-right">
+        <span class="mono-meta">Tip: Press <kbd>Ctrl K</kbd> to navigate</span>
+        <a href="#top" class="back-top" aria-label="Back to top">↑ Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT CASE-STUDY MODAL -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="modalCategory">PROJECT</span>
+          <h2 id="modalTitle" class="modal-title">Project Title</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="modalClose" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- COMMAND PALETTE (CTRL+K) -->
+  <div class="modal-backdrop" id="cmdPalette" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+    <div class="cmd-sheet">
+      <div class="cmd-input-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmdInput" placeholder="Type a command, project, or section..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmdList" role="listbox"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
